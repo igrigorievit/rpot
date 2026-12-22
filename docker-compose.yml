@@ -1,0 +1,16 @@
+# Базовая поставка: один инстанс (см. docs/architecture.md).
+services:
+  rpot:
+    build: .
+    image: rpot:local
+    ports:
+      - "8080:8080"
+    volumes:
+      - rp-data:/data
+    environment:
+      RPOT_UPSTREAM_URL: https://tariff.pochta.ru
+      # Остальные ручки — docs/config.md (TTL по классам = уровень достоверности).
+    restart: unless-stopped
+
+volumes:
+  rp-data:

@@ -1,0 +1,13 @@
+.git
+data
+dist
+bin
+docs
+README.md
+CLAUDE.md
+e2e
+scripts
+examples
+docker-compose*.yml
+.env.example
+.golangci.yml
